@@ -1,6 +1,6 @@
 # Recess starter games
 
-Free games the Recess app offers to download on an empty shelf. Each file here is the creator's own release,
+Free games and media the Recess app offers to download on an empty shelf. Each file here is the creator's own release,
 unchanged, under a licence that allows passing it on. Recess downloads them from this repository's releases and
 checks each file's SHA-256 before it reaches the shelf.
 
@@ -11,4 +11,17 @@ checks each file's SHA-256 before it reaches the shelf.
 
 Covers: Super Tilt Bro's is its own title screen; Libbet's is its own demo screen, captured from the game.
 
-If you made one of these games and want it removed, open an issue and it comes down.
+## Media (release v2)
+
+| Title | Kind | By | Licence | Source |
+|---|---|---|---|---|
+| Caminandes 1–3 | Show | Blender Foundation | CC BY 3.0 (`licences/blender-open-movies-CC-BY.txt`) | studio.blender.org |
+| Sprite Fright | Film | Blender Foundation | CC BY 4.0 (`licences/blender-open-movies-CC-BY.txt`) | studio.blender.org |
+| Pepper&Carrot 1–5 | Comics | David Revoy | CC BY 4.0 (`licences/pepper-carrot-CC-BY-4.0.txt`) | peppercarrot.com |
+| Alice's Adventures in Wonderland | Ebook | Lewis Carroll, John Tenniel; Standard Ebooks | Public domain, CC0 (`licences/alice-public-domain.txt`) | standardebooks.org |
+| Alice's Adventures in Wonderland | Audiobook | Read by Eric Leach for LibriVox | Public domain (`licences/alice-public-domain.txt`) | librivox.org |
+| Kevin MacLeod Picks | Music | Kevin MacLeod | CC BY 4.0 (`licences/kevin-macleod-CC-BY-4.0.txt`) | incompetech.com |
+
+The films are re-encoded to 720p and the comics packed one episode per .cbz; every change is listed in its licence file.
+
+If you made one of these and want it removed, open an issue and it comes down.
