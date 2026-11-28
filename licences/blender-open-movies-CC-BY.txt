@@ -6,4 +6,8 @@ Sprite Fright
 (CC) Blender Foundation | studio.blender.org — Creative Commons Attribution 4.0
 https://creativecommons.org/licenses/by/4.0/
 
+Sintel
+(CC) Blender Foundation | durian.blender.org — Creative Commons Attribution 3.0
+https://creativecommons.org/licenses/by/3.0/
+
 Changes: re-encoded to 720p H.264/AAC for phones. Otherwise unchanged.
